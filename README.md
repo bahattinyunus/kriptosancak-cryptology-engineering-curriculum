@@ -1,5 +1,8 @@
 # <p align="center">🎓 KriptoSancak: Kriptoloji Mühendisliği Müfredatı 🎓</p>
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 <p align="center">
   <img src="assets/banner_v2.png" alt="KriptoSancak Banner" width="100%">
 </p>
